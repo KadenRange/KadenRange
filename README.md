@@ -1,24 +1,21 @@
 # Kaden Range
-AI Solutions Engineer and CS senior at Auburn University (3.84 GPA) — I build production AI systems that solve real business problems.
 
-## What I Work On
-- RAG pipelines and agentic LLM workflows
-- Production AI deployment in constrained environments
-- Data intelligence pipelines and automation systems
+I'm an AI Integration Engineer at Real Chemistry and an Auburn University computer science graduate. I build and evaluate AI agents that work across enterprise software.
 
-## Featured Projects
-### [Loss-Driven Clustered Federated Learning (LDCFL)](https://github.com/KadenRange/LDCFL)
-Novel federated learning algorithm using per-class loss vectors and spherical k-means for client clustering under extreme non-IID conditions — 3× training speedup over IFCA while preserving data privacy.
+## Selected projects
 
-### [PuzzleBot — Personalized Chess Puzzle Generator](https://github.com/KadenRange/PuzzleBot)
-End-to-end ML system trained on 3.08M chess positions, integrating CNN/ResNet with Stockfish for personalized tactical puzzle generation.
+### [Loss-Driven Clustered Federated Learning](https://github.com/KadenRange/LDCFL)
+
+I explored whether federated learning clients could be grouped by what their models struggle with. I used per-class validation losses and spherical k-means to group clients with similar patterns of errors. In my experiment, training took 2.3 hours compared with 6.5 hours for IFCA, with a small trade-off in accuracy.
+
+### [PuzzleBot](https://github.com/KadenRange/PuzzleBot)
+
+We built a chess trainer that recommends puzzles based on mistakes in your own games. I integrated Stockfish to identify blunders and built the PyTorch training pipeline for CNN and ResNet models that classify 13 tactical patterns across 3.08 million labeled positions.
 
 ### [Transformer-Based Machine Translation](https://github.com/KadenRange/Transformer)
-PyTorch encoder-decoder Transformer trained on opus_books, achieving BLEU 22.44.
 
-## Interests
-Production AI systems, LLM orchestration, agentic workflows, and applied ML deployment.
+Our team built a PyTorch translation system based on *Attention Is All You Need*. I configured the tokenizer and connected the data, training, and evaluation pipelines. The model scored 22.44 BLEU on OPUS Books.
 
 ---
-📫 [Email](rangekaden@gmail.com)
-🔗 [LinkedIn](linkedin.com/in/kadenrange)
+
+[LinkedIn](https://www.linkedin.com/in/kadenrange/) · [Email](mailto:rangekaden@gmail.com)
