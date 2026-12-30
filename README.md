@@ -18,4 +18,4 @@ Our team built a PyTorch translation system based on *Attention Is All You Need*
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/kadenrange/) · [Email](mailto:rangekaden@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/kadenrange/)
